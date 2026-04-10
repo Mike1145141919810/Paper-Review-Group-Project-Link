@@ -1,0 +1,32 @@
+PPT Outline (5 Pages) + Full English Script
+Page 1: Title Slide
+Title: Paper Review & Connection to Group ProjectSubtitle: “AI is Soulless”: Hollywood Film Workers’ Strike and Emerging Perceptions of Generative CinemaProject Theme: AI’s Impact on the Film & TV IndustryGroup Members: [Names]Date: [Date]
+Page 2: Paper Core Overview
+Title: Why Hollywood Workers Struck Against Generative AI
+Research Goal: Explain the 2023 Hollywood strikes over AI and explore film workers’ perceptions of generative cinema.
+Methods: Participant observation on picket lines; semi‑structured interviews with 15 film workers (union & independent).
+4 Key Concerns:
+Automation: Job replacement, wage cuts, unauthorized use of likeness/IP.
+Alienation: Loss of on‑set collaboration, spontaneity, and human connection.
+Acceleration: Rushed production, lower quality, creative control loss, legal/safety risks.
+Artificiality: AI is “soulless” — cannot create genuine emotion or authentic storytelling.
+Page 3: Key Arguments & Contributions
+Title: Core Argument: Defending Creativity and the “Soul” of Cinema
+Main Claim: Workers resist studio exploitation of AI, not AI itself.
+Key Concept: The “soul” stands for human emotion, lived experience, and authentic creativity — irreplaceable by algorithms.
+Academic Contributions:
+A 4‑dimensional framework: automation–alienation–acceleration–artificiality.
+Advocates worker‑centered AI design instead of manager‑driven cost‑cutting.
+Page 4: Connection to Our Project
+Title: How This Paper Supports Our Project AI’s Impact on the Film & TV Industry
+Provides a clear analytical framework for evaluating AI’s effects.
+Adds a labor perspective missing from most tech‑focused reports.
+Supplies a real‑world case study: the 2023 Hollywood strikes.
+Boosts academic credibility as a peer‑reviewed ACM source.
+Page 5: Application to Our Project Structure
+Title: How We Use This Paper in Our Final Project
+Introduction: AI applications in film & TV.
+Impact Analysis: Use the 4‑dimensional framework.
+Case Study: 2023 Hollywood strikes over AI.
+Critical Discussion: “Soulless AI” vs. human creativity.
+Conclusion: Ethical, worker‑friendly AI for sustainable film & TV.
